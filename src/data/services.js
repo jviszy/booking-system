@@ -4,7 +4,7 @@ export const SERVICES = [
     name: 'The Classic',
     description: 'Precision scissor cut with hot towel finish',
     duration: '45 min',
-    price: '$45',
+    price: '₦45,000',
     icon: 'fa-scissors',
     image: 'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&h=400&fit=crop',
     tag: 'Most Popular'
@@ -14,7 +14,7 @@ export const SERVICES = [
     name: 'The Royal Beard',
     description: 'Straight razor sculpting with beard oil treatment',
     duration: '30 min',
-    price: '$35',
+    price: '₦35,000',
     icon: 'fa-user-tie',
     image: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&h=400&fit=crop',
     tag: null
@@ -24,7 +24,7 @@ export const SERVICES = [
     name: 'The Full Gentleman',
     description: 'Haircut, beard trim, hot towel & shoulder massage',
     duration: '75 min',
-    price: '$75',
+    price: '₦75,000',
     icon: 'fa-crown',
     image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&h=400&fit=crop',
     tag: 'Best Value'
@@ -34,7 +34,7 @@ export const SERVICES = [
     name: 'The Straight Razor',
     description: 'Traditional hot towel shave with premium creams',
     duration: '45 min',
-    price: '$55',
+    price: '₦55,000',
     icon: 'fa-fire',
     image: 'https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=600&h=400&fit=crop',
     tag: 'Signature'
@@ -44,7 +44,7 @@ export const SERVICES = [
     name: 'The Executive',
     description: 'Deep cleansing facial with charcoal mask',
     duration: '35 min',
-    price: '$40',
+    price: '₦40,000',
     icon: 'fa-spa',
     image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=400&fit=crop',
     tag: null
@@ -54,7 +54,7 @@ export const SERVICES = [
     name: 'The Young Sir',
     description: 'Gentle cut for gentlemen under 12',
     duration: '30 min',
-    price: '$30',
+    price: '₦30,000',
     icon: 'fa-child',
     image: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&h=400&fit=crop',
     tag: null
